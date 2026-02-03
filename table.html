@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Enrollment Data</title>
+    <!-- 1. External Stylesheets -->
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="exercise1.css">
+</head>
+<body>
+
+    <main>
+        <!-- The main table structure -->
+        <table class="enrollment-table">
+            <!-- Semantic caption for accessibility and context -->
+            <caption>Academic Enrollment Summary - 2024</caption>
+            
+            <!-- Table Header -->
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Course/Major</th>
+                    <th>Year/Level</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            
+            <!-- Table Body -->
+            <tbody>
+                <!-- Undergraduate Students (At least five required) -->
+                <tr class="undergraduate">
+                    <td>U1001</td>
+                    <td>Alice Johnson</td>
+                    <td>Computer Science</td>
+                    <td>Year 3</td>
+                    <td>Undergraduate</td>
+                </tr>
+                <tr class="undergraduate">
+                    <td>U1002</td>
+                    <td>Bob Smith</td>
+                    <td>Web Engineering</td>
+                    <td>Year 2</td>
+                    <td>Undergraduate</td>
+                </tr>
+                <tr class="undergraduate">
+                    <td>U1003</td>
+                    <td>Charlie Brown</td>
+                    <td>Information Systems</td>
+                    <td>Year 4</td>
+                    <td>Undergraduate</td>
+                </tr>
+                <tr class="undergraduate">
+                    <td>U1004</td>
+                    <td>Diana Prince</td>
+                    <td>Software Development</td>
+                    <td>Year 1</td>
+                    <td>Undergraduate</td>
+                </tr>
+                <tr class="undergraduate">
+                    <td>U1005</td>
+                    <td>Ethan Hunt</td>
+                    <td>Data Science</td>
+                    <td>Year 3</td>
+                    <td>Undergraduate</td>
+                </tr>
+                
+                <!-- Postgraduate Students (At least two required) -->
+                <tr class="postgraduate">
+                    <td>P2001</td>
+                    <td>Fiona Glenn</td>
+                    <td>MSc AI</td>
+                    <td>Year 1</td>
+                    <td>Postgraduate</td>
+                </tr>
+                <tr class="postgraduate">
+                    <td>P2002</td>
+                    <td>George Martin</td>
+                    <td>PhD Robotics</td>
+                    <td>Year 2</td>
+                    <td>Postgraduate</td>
+                </tr>
+            </tbody>
+            
+            <!-- Table Footer (Summary information) -->
+            <tfoot>
+                <tr>
+                    <td colspan="5">Total Enrolled: 7 Students (5 Undergraduate, 2 Postgraduate)</td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+
+</body>
+</html>

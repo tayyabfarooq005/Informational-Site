@@ -1,0 +1,77 @@
+/* Reset some default styles */
+body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ padding: 0;
+}
+/* Header and nav styling */
+header {
+ background-color: #1867b7;
+ color: white;
+ padding: 15px;
+ text-align: center;
+}
+nav {
+  background-color: #0066cc;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a.active {
+  background-color: white;
+  color: #004d99;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+/* Main content sections */
+main {
+ padding: 20px;
+}
+
+/* Footer styling */
+footer {
+ background-color: #0d60b2;
+ color: white;
+ text-align: center;
+ padding: 10px;
+}
+.p1 {
+    background-color: pink;
+    color: blue;
+    font-family: serif;
+    font-size: 12pt;
+    padding: 10px;
+}
+
+.p2 {
+    background-color: green;
+    color: white;
+    font-family: fantasy;
+    font-size: 14pt;
+    padding: 10px;
+}
+.highlight {
+  background-color: #ffe680;  /* light yellow */
+  text-align: center;
+  padding: 25px;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.about-img {
+  max-width: 300px;
+  border: 3px solid #004d99;
+  border-radius: 8px;
+}

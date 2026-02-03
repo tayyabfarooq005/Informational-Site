@@ -1,0 +1,42 @@
+/* A simple, clean CSS Reset */
+
+/* Box sizing normalization */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Remove default margin and padding */
+body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, ul, ol {
+    margin: 0;
+    padding: 0;
+}
+
+/* Set up basic font and line-height */
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    font-family: sans-serif;
+    background-color: #fff; /* Ensure a clean background */
+}
+
+/* Remove list styles (bullets/numbers) from ul and ol */
+ul, ol {
+    list-style: none;
+}
+
+/* Ensure images don't overflow */
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* Inherit font-family and font-size for forms */
+input, button, textarea, select {
+    font: inherit;
+}
+
+/* Table reset */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
